@@ -1,3 +1,14 @@
+
+The **Locators File** is used to map all important elements from your tested website. For this you need to inform the elements using this two nodes:
+* **`container`** - A page or its part (use this for better organization).
+   * **name** - Define a specific name for your container
+   * **locators** - Each container may contain a list of locators
+* **`locator`** - Represents an element in a page (textbox, button, link etc.). 
+   * **key** - Define a specific key for each element/locator
+   * **type** - Set the type of interaction with element (model, xpath, id etc). [see list](http://www.protractortest.org/#/api?view=ProtractorBy)
+      * Obs: If you need to use the **_parametrized interaction_** write **p:** before the type ex: **`p:xpath`**
+   * **value** - Inform the value for interaction
+
 Inside your project, create a folder named **`locators`** and put a file **`*_locators.json`**
 
 **/locators/demo_qaaut_locators.json**

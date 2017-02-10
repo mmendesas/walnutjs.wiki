@@ -23,10 +23,10 @@ Feature
         | "site_pass" | "sednemm"                   |
 
     Scenario: I want to connect to login page
-        Given user navigates to '${vars.site_url}'
-        When user fills 'Login-username' by replacing text with '${vars.site_user}'
-        And user fills 'Login-password' by replacing text with '${vars.site_pass}'
-        When user clicks on 'Login-btnEntrar'
+      Given user navigates to '${vars.site_url}'
+       When user fills 'Login-username' by replacing text with '${vars.site_user}'
+        And user fills 'Login-password' with '${vars.site_pass}'
+       When user clicks on 'Login-btnEntrar'
         And user clicks on 'Menu-Navigate:[Imagens]'
         And user clicks on 'Menu-Navigate:[Mapas]'
     

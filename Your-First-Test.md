@@ -10,7 +10,8 @@ For your first test, create the feature files inside `/test/**` folders
        > package.json
 
 
-Feature
+Feature file: `sample.feature`
+
     Feature: First test with walnutjs
 
     Scenario Outline: Load Feature Variables

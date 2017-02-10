@@ -31,3 +31,6 @@ Feature file: `sample.feature`
         And user clicks on 'Menu-Navigate:[Imagens]'
         And user clicks on 'Menu-Navigate:[Mapas]'
     
+To run your test just type the following in a command line:
+
+    protractor protractor.conf.js

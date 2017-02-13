@@ -3,7 +3,7 @@ Start by creating a simple folder and add **walnutjs** to it
     mkdir demo-qaaut && cd demo-qaaut
     npm install walnutjs
 
-Create the file protractor.conf.js with this content:
+Create the file **protractor.conf.js** with this content:
 
     exports.config = {
         allScriptsTimeout: 99999,

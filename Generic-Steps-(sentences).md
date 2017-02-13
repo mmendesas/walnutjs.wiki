@@ -22,7 +22,7 @@
 
 
 ### Page
-**/^user navigates to '(.*)'$/ **: Lets user navigates to a page
+** /^user navigates to '(.*)'$/ **: Lets user navigates to a page
 
 **/^user refreshes the page$/**: refreshes the current page
 

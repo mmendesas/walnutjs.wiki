@@ -1,1 +1,13 @@
-Welcome to the **walnutjs** wiki!
+# WalnutJS
+
+Welcome to the **WalnutJS** wiki!
+
+**WalnutJS** is a simple collection of generic steps for interact with web elements in _**AngularJS**_ sites.
+For this you use **Gherkin** method and write your tests in **BDD (Behavior Driven Development)** pattern.
+
+- [[Quick Start]]
+- [[Your first test]]
+- [[Generic Steps (sentences)]]
+- [[Locators File]]
+- [[Parametrized Interaction]]
+- [[Variables]]

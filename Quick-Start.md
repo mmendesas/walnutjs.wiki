@@ -46,6 +46,7 @@ Create the file protractor.conf.js with this content:
 
         resultJsonOutputFile: './test/results.json',
 
+        // Options to be passed to WalnutJS.
         walnutjsOpts: {
             enableDebugLog: false,          //default is disabled
             // waitElementTimeout: 2000,    //default is 10000

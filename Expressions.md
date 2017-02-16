@@ -1,3 +1,4 @@
+Expressions can be used to perform certain operations on the data to extend validation methods or work with more dynamic data.
 
 ***
 ## Concatenate

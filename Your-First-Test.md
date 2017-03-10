@@ -12,6 +12,7 @@ For your first test, create the feature files inside `/test/**` folders
 
 Feature file: `sample.feature`
 
+```gherkin
     Feature: First test with walnutjs
 
     Scenario Outline: Load Feature Variables
@@ -30,6 +31,7 @@ Feature file: `sample.feature`
        When user clicks on 'Login-btnEntrar'
         And user clicks on 'Menu-Navigate:[Imagens]'
         And user clicks on 'Menu-Navigate:[Mapas]'
+```
     
 To run your test just type the following in a command line:
 

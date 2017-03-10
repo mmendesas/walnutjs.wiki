@@ -13,6 +13,7 @@ Inside your project, create a folder named **`locators`** and put a file **`*_lo
 
 **/locators/demo_qaaut_locators.json**
 
+```json
     {
         "containers": [
             {
@@ -52,3 +53,4 @@ Inside your project, create a folder named **`locators`** and put a file **`*_lo
             }
         ]
     }
+```

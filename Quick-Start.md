@@ -1,10 +1,13 @@
 Start by creating a simple folder and add **walnutjs** to it
 
+```bash
     mkdir demo-qaaut && cd demo-qaaut
     npm install walnutjs
+```
 
 Create the file **protractor.conf.js** with this content:
 
+```javascript
     exports.config = {
         allScriptsTimeout: 99999,
         getPageTimeout: 60000,
@@ -53,3 +56,4 @@ Create the file **protractor.conf.js** with this content:
             // evidencesPath: '/evidences/' //default is '/test/logs/'
         }
     };
+```

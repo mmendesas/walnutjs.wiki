@@ -4,17 +4,21 @@ For your first test, create the feature files inside `/test/**` folders
        > test
           > feature
              > sample.feature
+          > step-defs
+             > custom-steps.js
           > locators
              > demo_qaaut_locators.json
+
        > protractor.conf.js
        > package.json
 
 
-Feature file: `sample.feature`
+Feature file: `sample-web.feature`
 
 ```gherkin
     Feature: First test with walnutjs
-
+    
+    @simple_web
     Scenario Outline: Load Feature Variables
         Given user stores the value '<varValue>' in variable '<varName>'
 
@@ -22,17 +26,17 @@ Feature file: `sample.feature`
         | varName     | varValue                    |
         | "site_url"  | "http://www.google.com.br"  |
         | "site_user" | "marcio.mendes"             |
-        | "site_pass" | "sednemm"                   |
 
-    Scenario: I want to connect to login page
-      Given user navigates to '${vars.site_url}'
-       When user fills 'Login-username' by replacing text with '${vars.site_user}'
-        And user fills 'Login-password' with '${vars.site_pass}'
-       When user clicks on 'Login-btnEntrar'
-        And user clicks on 'Menu-Navigate:[Imagens]'
-        And user clicks on 'Menu-Navigate:[Mapas]'
+    @simple_web
+    Scenario: I want see the Google Page
+        Given user navigates to '${vars.site_url}'        
+        When user fills 'GoogleHome-SearchInput' by replacing text with 'led zeppelin wikipedia'
+        And user clicks on 'GoogleResult-SiteLink'
+        And user waits for 5 seconds
 ```
     
 To run your test just type the following in a command line:
 
+```sh
     protractor protractor.conf.js
+```

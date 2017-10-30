@@ -6,8 +6,13 @@ The **Locators File** is used to map all important elements from your tested web
 * **`locator`** - Represents an element in a page (textbox, button, link etc.). 
    * **key** - Define a specific key for each element/locator
    * **type** - Set the type of interaction with element (model, xpath, id etc). [see list](http://www.protractortest.org/#/api?view=ProtractorBy)
-      * Obs: If you need to use the **_parametrized interaction_** write **p:** before the type ex: **`p:xpath`**
+      * Obs: If you need to use the **_parameterized interaction_** write **p:** before the type ex: **`p:xpath`**
    * **value** - Inform the value for interaction
+   * **options (optional)** - Define a specific filter for current locator result
+      * `enabled`: get the `isEnabled()` element from
+      * `displayed`: get the `isDisplayed()` element from list
+      * `first`: get the first element from list
+      * `last`: get the last element from list
 
 Inside your project, create a folder named **`locators`** and put a file **`*_locators.json`**
 

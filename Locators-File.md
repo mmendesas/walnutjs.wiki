@@ -9,7 +9,7 @@ The **Locators File** is used to map all important elements from your tested web
       * Obs: If you need to use the **_parameterized interaction_** write **p:** before the type ex: **`p:xpath`**
    * **value** - Inform the value for interaction
    * **options (optional)** - Define a specific filter for current locator result
-      * `enabled`: get the `isEnabled()` element from
+      * `enabled`: get the `isEnabled()` element from list
       * `displayed`: get the `isDisplayed()` element from list
       * `first`: get the first element from list
       * `last`: get the last element from list
@@ -38,6 +38,12 @@ Inside your project, create a folder named **`locators`** and put a file **`*_lo
                         "key": "btnEntrar",
                         "type": "buttonText",
                         "value": "Entrar"
+                    },
+                    {
+                        "key": "buttonByText",
+                        "type": "p:xpath",
+                        "value": "//button[text()='{0}']",
+                        "options": "enabled"
                     }
                 ]
             },

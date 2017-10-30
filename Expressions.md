@@ -22,6 +22,16 @@ how to use: **cpf()** or **cpf(f)**
     cpf(f)    |  132.244.562.47
 
 ***
+## CNPJ
+* Used to generate a valid CNPJ with or without format
+
+how to use: **cnpj()** or **cnpj(f)**
+
+    example    |  result
+    cnpj()     |  12072949000186
+    cnpj(f)    |  12.072.949/0001-86
+
+***
 ## Math
 * Used to make simple math operations
 

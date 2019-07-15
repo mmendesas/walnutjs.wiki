@@ -1,4 +1,4 @@
-# WalnutJS
+# **walnutjs**
 
 Welcome to the **WalnutJS** wiki!
 

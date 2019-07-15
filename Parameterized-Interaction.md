@@ -1,8 +1,8 @@
-## Parametrized Interaction
+## Parameterized Interaction
 
-With this way of interaction, you can use one or more parameters in your locators value, leaving your interaction more dynamic. The example below will make it more clearer.
+With this way of interaction, you can use one or more parameters in your locator's value, leaving your interaction more dynamic. The example below will make it clearer.
 
-**Example**: Imagine that you has a page with a side bar with three menus with submenus, and you need to interact with those elements. After take a look at source code of this page, you decide to use the **xpath** type for your interaction.
+**Example**: Imagine that you have a page with a sidebar with three menus with submenus, and you need to interact with those elements. After taking a look at the source code of this page, you decide to use the **XPath** type for your interaction.
 
     //span[text()='Products']
 
@@ -10,7 +10,7 @@ When you go to the next interaction you realize that you will use the same type 
 
     //span[text()='Contacts']
 
-If you look at those two locatos, both uses the xpath for interaction and the name of menu is the only thing that change, so in this case, the best way to interact is use parameters.
+If you look at those two locations, both uses the XPath for interaction and the name of menu is the only thing that change, so in this case, the best way to interact is using `parameters`.
 
     //span[text()='{0}']
 

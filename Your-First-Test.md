@@ -38,5 +38,5 @@ Feature file: `sample-web.feature`
 To run your test just type the following in a command line:
 
 ```sh
-    protractor protractor.conf.js
+    $(npm bin)/walnut
 ```

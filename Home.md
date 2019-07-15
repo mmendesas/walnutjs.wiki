@@ -15,6 +15,6 @@ See a complete example in [WalnutJS Test Project](https://github.com/mmendesas/w
 - [[Your first test]]
 - [[Generic Steps (sentences)]]
 - [[Locators File]]
-- [[Parametrized Interaction]]
+- [[Parameterized Interaction]]
 - [[Variables]]
 - [[Expressions]]

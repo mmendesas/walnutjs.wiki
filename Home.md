@@ -2,10 +2,14 @@
 
 Welcome to the **WalnutJS** wiki!
 
-**WalnutJS** is a simple collection of generic steps for interact with web elements in _**AngularJS**_ sites.
-For this you use **Gherkin** method and write your tests in **BDD (Behavior Driven Development)** pattern.
+**walnutjs** is a collection of generic steps for interact with web-applications.
 
-See a complete example in [WalnutJS Test Project](https://github.com/mmendesas/walnutjs-test).
+You can easily simulate user interactions using a business-readable way.
+You only need to write some feature files using the **Gherkin** syntax and plan your tests with **BDD (Behavior Driven Development)** pattern.
+
+Enjoy It!
+
+See a complete example in [WalnutJS Test Project](https://github.com/mmendesas/walnutjs-boilerplate).
 
 - [[Quick Start]]
 - [[Your first test]]
